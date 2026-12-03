@@ -1,9 +1,11 @@
-# Bypass reCAPTCHA v2 in Python without a Browser (requests + CapMonster Cloud)
+# reCAPTCHA v2 Solver for Python requests, No Browser (CapMonster Cloud)
 
 [![tests](https://github.com/CapMonsterCloud/python-requests-recaptcha-v2-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-requests-recaptcha-v2-solver/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![requests](https://img.shields.io/badge/HTTP-requests-2C5BB4)](https://requests.readthedocs.io/)
 
-A small **Python reCAPTCHA v2** example that works **without Selenium or a headless browser**: it reads the form with `requests`, gets a token from the official [CapMonster Cloud](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v2&utm_content=intro) Python SDK and submits the form over HTTP. Useful for lightweight scrapers and API-style integrations on sites you are allowed to automate.
+A small **Python reCAPTCHA v2 solver** that works **without Selenium or a headless browser**: it reads the form with `requests`, gets a token from the official [CapMonster Cloud reCAPTCHA v2 solver](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v2&utm_content=intro) Python SDK and submits the form over HTTP. Useful for lightweight scrapers and API-style integrations on sites you are allowed to automate.
 
 ## What this example does
 
@@ -57,7 +59,7 @@ pytest -q
 
 ## Get an API key
 
-This example needs a CapMonster Cloud account and API key. Register and get the key on the [reCAPTCHA v2 solver page](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v2&utm_content=cta). There you will also find pricing and the API description.
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [reCAPTCHA v2 solver page](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v2&utm_content=cta). There you will also find pricing and the API description. New users can ask support for a $0.10 test balance after registering.
 
 ## Responsible use
 
@@ -67,3 +69,7 @@ Use this example only on websites you own or have explicit permission to automat
 
 - Python SDK: [CapMonster Cloud Python SDK](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)
 - reCAPTCHA v2 solving with CapMonster Cloud: [capmonster.cloud/en/recaptcha-v2](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-requests-recaptcha-v2&utm_content=links)
+
+---
+
+reCAPTCHA is a trademark of Google LLC. CapMonster Cloud is not affiliated with or endorsed by Google.
